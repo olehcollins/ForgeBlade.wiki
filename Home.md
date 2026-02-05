@@ -95,7 +95,7 @@ On each successful commit to `main`:
 
 ## 🔗 Links
 
-- **GitHub Repository**: *(add link here)*
+- **GitHub Repository**: *https://github.com/olehcollins/ForgeBlade*
 - **Live API URL**: *(add link here)*
 - **Swagger UI**: *(add link here)*
 
